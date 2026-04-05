@@ -1,0 +1,80 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+.pnp.cjs
+
+# Testing
+/coverage
+
+# Next.js
+.next/
+out/
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug - Removed npm and yarn logs, kept pnpm
+.pnpm-debug.log*
+
+# Local env files
+.env
+.env*
+!.env.example
+
+# Vercel
+.vercel
+
+# Monorepo
+.turbo
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+
+# Logs for pnpm only
+logs
+*.log
+.pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of ‘npm pack’ (can also be used with pnpm)
+*.tgz
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test/
+!.vscode/
+
+# Temporary folders
+tmp/
+temp/
+
+# pnpm store (if you use stored content)
+.pnpm-store/
+
+# Prisma
+packages/database/prisma/client
